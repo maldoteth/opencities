@@ -42,6 +42,6 @@ It only adds `places/gb/winchester`. Nothing outside that folder changes. The ca
 ## Checks
 
 - [x] The branch has the newest `main`, and `npm run check`, `npm run neighbors` and `npm test` pass. No limit or check changed
-- [x] I looked at it on the running site, from the opening view and at its landmarks
+- [x] I looked at it on the running site: the opening view, Winchester Cathedral, The Great Hall, Winchester College Chapel and City Mill
 - [x] Nothing was copied or traced from Google, Apple, Bing, Yelp or Tripadvisor
 
