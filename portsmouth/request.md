@@ -24,7 +24,8 @@ It only adds `places/gb/portsmouth`. Nothing outside that folder changes. The ca
 | --- | --- | --- |
 | Buildings, streets, water, parks | [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | ODbL-1.0 |
 | Heights of the ground, roofs, chimneys and trees | [Environment Agency, National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme) | OGL-UK-3.0 |
-| Photos of the ground and roof colors | [Hampshire County Council, aerial photography 2013](https://wiki.openstreetmap.org/wiki/Hampshire) | OGL-UK-3.0 |
+| Photos of the ground and roof colors | [Hampshire County Council, aerial photography 2013](http://hampshire.geodata.soton.ac.uk/) | OGL-UK-3.0 |
+| Colors of the ground beyond the aerial photos | [Copernicus Sentinel-2](https://dataspace.copernicus.eu) | Copernicus Sentinel data terms |
 | Shape of Spinnaker Tower | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/portsmouth_spinnaker.py) | MIT |
 | Shape of HMS Victory | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/portsmouth_victory.py) | MIT |
 
