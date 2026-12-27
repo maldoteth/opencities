@@ -2,9 +2,9 @@
 
 Basingstoke, England: 26,085 buildings across 8 km. For 97% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 28,957 chimneys and 90,000 trees come from the same scan.
 
-The Anvil has its own 3D model, which I made from the scan and openly licensed photos.
+The Anvil is a simple shape: plain sections at the heights measured in the scan.
 
-It only adds `places/gb/basingstoke`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
+It only adds `places/gb/basingstoke`. Nothing outside that folder changes. 
 
 ## Picture
 

@@ -2,7 +2,9 @@
 
 Hastings, England: 28,042 buildings across 8 km. For 98% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 18,408 chimneys and 90,000 trees come from the same scan.
 
-Hastings Castle, Hastings Pier, Marine Court and Net Huts have their own 3D model, which I made from the scan and openly licensed photos.
+Hastings Castle, Hastings Pier and Net Huts have their own 3D model, which I made from the scan and openly licensed photos.
+
+Marine Court is a simple shape: plain sections at the heights measured in the scan.
 
 It only adds `places/gb/hastings`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
 
@@ -26,7 +28,6 @@ It only adds `places/gb/hastings`. Nothing outside that folder changes. The card
 | Heights of the ground, roofs, chimneys and trees | [Environment Agency, National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme) | OGL-UK-3.0 |
 | Colors of the ground | [Copernicus Sentinel-2](https://dataspace.copernicus.eu) | Copernicus Sentinel data terms |
 | Shape of Hastings Pier | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_pier.py) | MIT |
-| Shape of Marine Court | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_marine_court.py) | MIT |
 | Shape of Hastings Castle | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_castle.py) | MIT |
 | Shape of Net Huts | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/hastings_net_huts.py) | MIT |
 
