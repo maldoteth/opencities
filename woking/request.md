@@ -40,6 +40,6 @@ It only adds `places/gb/woking`. Nothing outside that folder changes. The card p
 ## Checks
 
 - [x] The branch has the newest `main`, and `npm run check`, `npm run neighbors` and `npm test` pass. No limit or check changed
-- [x] I looked at it on the running site: the opening view, Shah Jahan Mosque, The Lightbox, Christ Church and DoubleTree by Hilton Woking
+- [x] I looked at it on the running site: the opening view, Shah Jahan Mosque, The Lightbox, Victoria Place, Christ Church and DoubleTree by Hilton Woking
 - [x] Nothing was copied or traced from Google, Apple, Bing, Yelp or Tripadvisor
 

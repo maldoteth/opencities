@@ -40,6 +40,6 @@ It only adds `places/gb/crawley`. Nothing outside that folder changes. The card 
 ## Checks
 
 - [x] The branch has the newest `main`, and `npm run check`, `npm run neighbors` and `npm test` pass. No limit or check changed
-- [x] I looked at it on the running site: the opening view, St Nicholas' Church, Worth
+- [x] I looked at it on the running site: the opening view, St Nicholas' Church, Worth and The Beehive
 - [x] Nothing was copied or traced from Google, Apple, Bing, Yelp or Tripadvisor
 
