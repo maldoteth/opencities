@@ -2,7 +2,9 @@
 
 Farnham, England: 20,265 buildings across 6 km. For 95% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 21,376 chimneys and 90,000 trees come from the same scan.
 
-Farnham Castle, St Thomas on the Bourne and Waverley Abbey House have their own 3D model, which I made from the scan and openly licensed photos.
+Farnham Castle and Waverley Abbey House have their own 3D model, which I made from the scan and openly licensed photos.
+
+St Thomas on the Bourne is a simple shape: plain sections at the heights measured in the scan.
 
 It only adds `places/gb/farnham`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
 
@@ -28,7 +30,6 @@ It only adds `places/gb/farnham`. Nothing outside that folder changes. The card 
 | Photos of the ground and roof colors | [Hampshire County Council, aerial photography 2013](http://hampshire.geodata.soton.ac.uk/) | OGL-UK-3.0 |
 | Shape of Farnham Castle | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/farnham_castle.py) | MIT |
 | Shape of Waverley Abbey House | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/farnham_waverley_house.py) | MIT |
-| Shape of St Thomas on the Bourne | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/farnham_bourne_church.py) | MIT |
 
 ## Load speed
 
