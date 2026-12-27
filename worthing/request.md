@@ -2,7 +2,9 @@
 
 Worthing, England: 29,681 buildings across 8 km. For 99% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 18,709 chimneys and 89,579 trees come from the same scan.
 
-Dome Cinema, Pavilion Theatre and Worthing Pier have their own 3D model, which I made from the scan and openly licensed photos.
+Dome Cinema and Worthing Pier have their own 3D model, which I made from the scan and openly licensed photos.
+
+Pavilion Theatre is a simple shape: plain sections at the heights measured in the scan.
 
 It only adds `places/gb/worthing`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
 
@@ -27,7 +29,6 @@ It only adds `places/gb/worthing`. Nothing outside that folder changes. The card
 | Colors of the ground | [Copernicus Sentinel-2](https://dataspace.copernicus.eu) | Copernicus Sentinel data terms |
 | Shape of Worthing Pier | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/worthing_pier.py) | MIT |
 | Shape of Dome Cinema | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/worthing_dome.py) | MIT |
-| Shape of Pavilion Theatre | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/worthing_pavilion.py) | MIT |
 
 ## Load speed
 
