@@ -4,11 +4,11 @@ Eastbourne's bandstand becomes a simple shape, as you asked for in #328. The bui
 
 - The place's card and share picture show the new shape, because the opening view looks at it.
 - `SOURCES.md` is new. It holds the credits for the laser scan, the ground colors and the three models that stay (the pier, the Wish Tower and Beachy Head Lighthouse).
-- Nothing else in Eastbourne changed.
+- The houses get their windows back. Since #101 their wall look `5` means a floodlit wall without windows. #360 has the whole story and does the same for the other three towns.
 
 ## Picture
 
-![The opening view, and the bandstand up close](https://raw.githubusercontent.com/maldoteth/opencities/pictures/eastbourne-bandstand/sheet.jpg)
+![The opening view, with the bandstand in front](https://raw.githubusercontent.com/maldoteth/opencities/pictures/eastbourne-bandstand/sheet.jpg)
 
 ## Sources
 
