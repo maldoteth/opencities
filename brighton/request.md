@@ -2,7 +2,9 @@
 
 Brighton, England: 41,997 buildings across 10 km. For all but a few the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 16,396 chimneys and 90,000 trees come from the same scan.
 
-Brighton i360, Brighton Palace Pier and Royal Pavilion have their own 3D model, which I made from the scan and openly licensed photos.
+Brighton Palace Pier and Royal Pavilion have their own 3D model, which I made from the scan and openly licensed photos.
+
+Brighton i360 is a simple shape: plain sections at the heights measured in the scan.
 
 It only adds `places/gb/brighton`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
 
@@ -25,9 +27,10 @@ It only adds `places/gb/brighton`. Nothing outside that folder changes. The card
 | Buildings, streets, water, parks | [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | ODbL-1.0 |
 | Heights of the ground, roofs, chimneys and trees | [Environment Agency, National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme) | OGL-UK-3.0 |
 | Shape of Royal Pavilion | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/brighton_pavilion.py) | MIT |
-| Shape of Brighton i360 | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/brighton_i360.py) | MIT |
 | Shape of Brighton Palace Pier | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/brighton_palace_pier.py) | MIT |
 | Colors of the ground | [Copernicus Sentinel-2](https://dataspace.copernicus.eu) | Copernicus Sentinel data terms |
+
+- Brighton i360: height 162 m, from https://en.wikipedia.org/wiki/Brighton_i360
 
 ## Load speed
 
