@@ -31,9 +31,9 @@ It only adds `places/gb/basingstoke`. Nothing outside that folder changes. The c
 
 | | Basingstoke | London | Limit |
 | --- | --- | --- | --- |
-| Shapes in graphics memory | 103 MB | 137 MB | 250 MB |
+| Shapes in graphics memory | 104 MB | 137 MB | 250 MB |
 | Page memory | 46 MB | 75 MB | 150 MB |
-| Data to open | 1.22 MB | 1.86 MB | 2.5 MB |
+| Data to open | 1 MB | 1.86 MB | 2.5 MB |
 
 `DESKTOP=1 npm run speed`, one after the other on the same computer. It has no graphics card, so its times say nothing and I left them out.
 

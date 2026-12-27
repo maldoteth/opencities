@@ -31,9 +31,9 @@ It only adds `places/gb/andover`. Nothing outside that folder changes. The card 
 
 | | Andover | London | Limit |
 | --- | --- | --- | --- |
-| Shapes in graphics memory | 69 MB | 137 MB | 250 MB |
-| Page memory | 36 MB | 75 MB | 150 MB |
-| Data to open | 1.08 MB | 1.86 MB | 2.5 MB |
+| Shapes in graphics memory | 71 MB | 137 MB | 250 MB |
+| Page memory | 37 MB | 75 MB | 150 MB |
+| Data to open | 1.1 MB | 1.86 MB | 2.5 MB |
 
 `DESKTOP=1 npm run speed`, one after the other on the same computer. It has no graphics card, so its times say nothing and I left them out.
 

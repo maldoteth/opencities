@@ -32,9 +32,9 @@ It only adds `places/gb/aldershot`. Nothing outside that folder changes. The car
 
 | | Aldershot | London | Limit |
 | --- | --- | --- | --- |
-| Shapes in graphics memory | 188 MB | 137 MB | 250 MB |
-| Page memory | 74 MB | 75 MB | 150 MB |
-| Data to open | 1.15 MB | 1.86 MB | 2.5 MB |
+| Shapes in graphics memory | 191 MB | 137 MB | 250 MB |
+| Page memory | 75 MB | 75 MB | 150 MB |
+| Data to open | 0.54 MB | 1.86 MB | 2.5 MB |
 
 `DESKTOP=1 npm run speed`, one after the other on the same computer. It has no graphics card, so its times say nothing and I left them out.
 
