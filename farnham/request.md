@@ -1,6 +1,6 @@
 ## What this adds
 
-Farnham, England: 20,265 buildings across 6 km. For 95% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 21,376 chimneys and 90,000 trees come from the same scan.
+Farnham, England: 10,992 buildings across 4.6 km. For 95% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 11,595 chimneys and 66,124 trees come from the same scan.
 
 Farnham Castle and Waverley Abbey House have their own 3D model, which I made from the scan and openly licensed photos.
 
@@ -35,8 +35,9 @@ It only adds `places/gb/farnham`. Nothing outside that folder changes. The card 
 
 | | Farnham | London | Limit |
 | --- | --- | --- | --- |
-| Shapes in graphics memory | 153 MB | 137 MB | 250 MB |
-| Page memory | 123 MB | 75 MB | 150 MB |
+| Shapes in graphics memory | 53 MB | 137 MB | 250 MB |
+| Added up with Aldershot beside it (191 MB alone) | 244 MB | | 250 MB |
+| Page memory | 27 MB | 75 MB | 150 MB |
 | Data to open | 1.01 MB | 1.86 MB | 2.5 MB |
 
 `DESKTOP=1 npm run speed`, one after the other on the same computer. It has no graphics card, so its times say nothing and I left them out.

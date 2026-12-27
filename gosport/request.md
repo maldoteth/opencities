@@ -1,6 +1,6 @@
 ## What this adds
 
-Gosport, England: 31,667 buildings across 7 km. For 99% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 13,904 chimneys and 61,597 trees come from the same scan.
+Gosport, England: 16,261 buildings across 5.6 km. For 99% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 7,140 chimneys and 47,357 trees come from the same scan.
 
 Holy Trinity Church has its own 3D model, which I made from the scan and openly licensed photos.
 
@@ -32,9 +32,10 @@ It only adds `places/gb/gosport`. Nothing outside that folder changes. The card 
 
 | | Gosport | London | Limit |
 | --- | --- | --- | --- |
-| Shapes in graphics memory | 95 MB | 137 MB | 250 MB |
-| Page memory | 39 MB | 75 MB | 150 MB |
-| Data to open | 1.12 MB | 1.86 MB | 2.5 MB |
+| Shapes in graphics memory | 60 MB | 137 MB | 250 MB |
+| Added up with Portsmouth beside it (169 MB alone) | 229 MB | | 250 MB |
+| Page memory | 29 MB | 75 MB | 150 MB |
+| Data to open | 0.42 MB | 1.86 MB | 2.5 MB |
 
 `DESKTOP=1 npm run speed`, one after the other on the same computer. It has no graphics card, so its times say nothing and I left them out.
 

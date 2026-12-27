@@ -1,6 +1,6 @@
 ## What this adds
 
-Fareham, England: 20,876 buildings across 7 km. For 99% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 18,083 chimneys and 90,000 trees come from the same scan.
+Fareham, England: 15,262 buildings across 5.3 km. For 99% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 13,220 chimneys and 77,379 trees come from the same scan.
 
 Cams Hall has its own 3D model, which I made from the scan and openly licensed photos.
 
@@ -31,9 +31,10 @@ It only adds `places/gb/fareham`. Nothing outside that folder changes. The card 
 
 | | Fareham | London | Limit |
 | --- | --- | --- | --- |
-| Shapes in graphics memory | 84 MB | 137 MB | 250 MB |
-| Page memory | 40 MB | 75 MB | 150 MB |
-| Data to open | 0.54 MB | 1.86 MB | 2.5 MB |
+| Shapes in graphics memory | 64 MB | 137 MB | 250 MB |
+| Added up with Portsmouth beside it (169 MB alone) | 233 MB | | 250 MB |
+| Page memory | 31 MB | 75 MB | 150 MB |
+| Data to open | 0.39 MB | 1.86 MB | 2.5 MB |
 
 `DESKTOP=1 npm run speed`, one after the other on the same computer. It has no graphics card, so its times say nothing and I left them out.
 
