@@ -2,7 +2,7 @@
 
 Guildford, England: 23,688 buildings across 7 km. For 99% of them the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 31,260 chimneys and 90,000 trees come from the same scan.
 
-Guildford Cathedral has its own 3D model, which I made from the scan and openly licensed photos.
+Guildford Cathedral and Guildford Castle are simple shapes: plain sections at the heights measured in the scan.
 
 It only adds `places/gb/guildford`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
 
@@ -25,7 +25,6 @@ It only adds `places/gb/guildford`. Nothing outside that folder changes. The car
 | Buildings, streets, water, parks | [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | ODbL-1.0 |
 | Heights of the ground, roofs, chimneys and trees | [Environment Agency, National LIDAR Programme](https://www.data.gov.uk/dataset/f0db0249-f17b-4036-9e65-309148c97ce4/national-lidar-programme) | OGL-UK-3.0 |
 | Photos of the ground and roof colors | [Surrey County Council, Surrey Air Survey](https://wiki.openstreetmap.org/wiki/Surrey_Air_Survey) | ODbL-1.0 |
-| Shape of Guildford Cathedral | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/guildford_cathedral.py) | MIT |
 
 - Guildford Cathedral: height 49 m, from https://en.wikipedia.org/wiki/Guildford_Cathedral
 - Guildford Castle: height 19 m, from https://historicengland.org.uk/listing/the-list/list-entry/1012340

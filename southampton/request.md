@@ -2,7 +2,9 @@
 
 Southampton, England: 41,561 buildings across 10 km. For all but a few the height and roof shape come from the Environment Agency's national laser scan, and the rest are estimated. The ground, 15,415 chimneys and 90,000 trees come from the same scan.
 
-Netley Abbey, Southampton Civic Centre and The Bargate have their own 3D model, which I made from the scan and openly licensed photos.
+Netley Abbey and The Bargate have their own 3D model, which I made from the scan and openly licensed photos.
+
+Southampton Civic Centre is a simple shape: plain sections at the heights measured in the scan.
 
 It only adds `places/gb/southampton`. Nothing outside that folder changes. The card picture is from my own copy of the viewer.
 
@@ -27,7 +29,6 @@ It only adds `places/gb/southampton`. Nothing outside that folder changes. The c
 | Photos of the ground and roof colors | [Hampshire County Council, aerial photography 2013](http://hampshire.geodata.soton.ac.uk/) | OGL-UK-3.0 |
 | Shape of The Bargate | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/southampton_bargate.py) | MIT |
 | Shape of Netley Abbey | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/southampton_netley_abbey.py) | MIT |
-| Shape of Southampton Civic Centre | [My own model](https://github.com/maldoteth/world-walk/blob/main/tools/england/southampton_civic_centre.py) | MIT |
 
 ## Load speed
 
